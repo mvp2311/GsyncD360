@@ -12,7 +12,7 @@ During internal testing, it was found that typo tolerance works as expected for 
 
 ### Observation
 - ✅ Typo tolerance is functional for titles.
-- ❌ Typo tolerance is not applied to article content.
+- ❌ Typo tolerance is not applied to article contents.
 
 ## 🔍 Developer Analysis
 
